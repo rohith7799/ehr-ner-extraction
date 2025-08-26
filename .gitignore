@@ -1,0 +1,5 @@
+# Ignore virtual environments
+nervenv/
+
+# Ignore unnecessary folder
+Not required files/
