@@ -147,7 +147,7 @@ performing **Disease Named Entity Recognition (NER)** using a fine-tuned
 
 ## 👨‍💻 Contributors
 
--   **Your Name** -- Project Lead & Developer
+-   **Rohith Kumar** 
 
 ------------------------------------------------------------------------
 
